@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Touch On Two</string>
+    <string name="accessibility_service_description">Touch On Two Accessibility Service allows the app to simulate multi-touch gestures for enhanced functionality. This service can perform touch gestures on your behalf when enabled.</string>
+</resources>
